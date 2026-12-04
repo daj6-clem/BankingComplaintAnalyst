@@ -3,10 +3,8 @@ from src.models.models import Transaction
 
 
 class TransactionRepository:
-    def __init__(self, db: Session):
+    def get_by_account_id(self, db:Session, account_id):
         self.db = db
-
-    def get_by_account_id(self, account_id):
         return (
             self.db.query(Transaction)
             .filter(Transaction.account_id == account_id)
@@ -14,7 +12,8 @@ class TransactionRepository:
             .all()
         )
 
-    def get_deposits(self, account_id):
+    def get_deposits(self, db:Session, account_id):
+        self.db = db
         return (
             self.db.query(Transaction)
             .filter(

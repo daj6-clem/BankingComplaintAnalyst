@@ -82,3 +82,6 @@ class ComplaintService:
 
     def get_csh_history(self, db):
         return self.csh_repo.get_csh_history(db)
+
+    def get_csh_history_for_complaint(self, db, complaint_id):
+        return self.csh_repo.get_csh_history_for_complaint(db, complaint_id)

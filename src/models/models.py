@@ -53,6 +53,10 @@ class ApprovalStatus(Enum):
     PENDING = "Pending"
     APPROVED = "Approved"
     REJECTED = "Rejected"
+    ESCALATED = "Escalated"
+    UNDER_REVIEW = "Under Review"
+    REQUESTED_CHANGES = "Requested Changes"
+    
 
 
 class Customer (Base):
@@ -223,7 +227,7 @@ class ReviewDecision(Base):
 class AuditLog(Base):
     __tablename__ = "audit_log"
 
-    audit_id = Column(String,primary_key=True,default=lambda: str(uuid.uuid4()))
+    audit_id = Column(Integer,primary_key=True,autoincrement=True)
     entity_name = Column(String, nullable=False)
     entity_id = Column(String, nullable=False)
     action_type = Column(String, nullable = False)

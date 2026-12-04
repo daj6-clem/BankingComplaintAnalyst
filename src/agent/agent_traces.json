@@ -1,7 +1,7 @@
 [
     {
         "node": "load_complaint",
-        "started_at": "2026-11-19T21:56:50.799879+00:00",
+        "started_at": "2026-11-20T14:23:38.829243+00:00",
         "input": {
             "complaint_id": "CMP-001"
         },
@@ -14,11 +14,11 @@
                 "details": "Customer disputes an overdraft fee."
             }
         },
-        "finished_at": "2026-11-19T21:56:50.799962+00:00"
+        "finished_at": "2026-11-20T14:23:38.829364+00:00"
     },
     {
         "node": "classify_issue",
-        "started_at": "2026-11-19T21:56:50.801603+00:00",
+        "started_at": "2026-11-20T14:23:38.831787+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -35,11 +35,11 @@
                 "confidence": 0.75
             }
         },
-        "finished_at": "2026-11-19T21:56:50.801744+00:00"
+        "finished_at": "2026-11-20T14:23:38.831954+00:00"
     },
     {
         "node": "gather_operational_evidence",
-        "started_at": "2026-11-19T21:56:50.803811+00:00",
+        "started_at": "2026-11-20T14:23:38.833645+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -79,11 +79,11 @@
                 "contradictions": []
             }
         },
-        "finished_at": "2026-11-19T21:56:50.804064+00:00"
+        "finished_at": "2026-11-20T14:23:38.833805+00:00"
     },
     {
         "node": "retrieve_policy_evidence",
-        "started_at": "2026-11-19T21:56:50.806173+00:00",
+        "started_at": "2026-11-20T14:23:38.835545+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -151,11 +151,11 @@
                 "contradictions": []
             }
         },
-        "finished_at": "2026-11-19T21:56:50.806277+00:00"
+        "finished_at": "2026-11-20T14:23:38.835677+00:00"
     },
     {
         "node": "validate_evidence",
-        "started_at": "2026-11-19T21:56:50.807767+00:00",
+        "started_at": "2026-11-20T14:23:38.837400+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -228,11 +228,11 @@
                 "contradictions": []
             }
         },
-        "finished_at": "2026-11-19T21:56:50.807810+00:00"
+        "finished_at": "2026-11-20T14:23:38.837456+00:00"
     },
     {
         "node": "create_case_summary",
-        "started_at": "2026-11-19T21:56:50.809530+00:00",
+        "started_at": "2026-11-20T14:23:38.838985+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -286,11 +286,11 @@
                 "analysis": "Additional transaction evidence should be reviewed."
             }
         },
-        "finished_at": "2026-11-19T21:56:50.809777+00:00"
+        "finished_at": "2026-11-20T14:23:38.839220+00:00"
     },
     {
         "node": "propose_action",
-        "started_at": "2026-11-19T21:56:50.811584+00:00",
+        "started_at": "2026-11-20T14:23:38.840797+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -349,11 +349,11 @@
                 "approval_required": true
             }
         },
-        "finished_at": "2026-11-19T21:56:50.811846+00:00"
+        "finished_at": "2026-11-20T14:23:38.840970+00:00"
     },
     {
         "node": "save_recommendation",
-        "started_at": "2026-11-19T21:56:50.813736+00:00",
+        "started_at": "2026-11-20T14:23:38.842365+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -413,11 +413,11 @@
         "output": {
             "recommendation_id": "REC-001"
         },
-        "finished_at": "2026-11-19T21:56:50.813866+00:00"
+        "finished_at": "2026-11-20T14:23:38.842490+00:00"
     },
     {
         "node": "request_supervisor_review",
-        "started_at": "2026-11-19T21:56:50.815908+00:00",
+        "started_at": "2026-11-20T14:23:38.844319+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -478,11 +478,11 @@
         "output": {
             "approval_request_id": "APR-001"
         },
-        "finished_at": "2026-11-19T21:56:50.816002+00:00"
+        "finished_at": "2026-11-20T14:23:38.844416+00:00"
     },
     {
         "node": "wait_for_approval",
-        "started_at": "2026-11-19T21:56:50.817419+00:00",
+        "started_at": "2026-11-20T14:23:38.846284+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -545,11 +545,11 @@
             "approval_status": "changes_requested",
             "supervisor_feedback": "Provide additional transaction evidence."
         },
-        "finished_at": "2026-11-19T21:56:50.817461+00:00"
+        "finished_at": "2026-11-20T14:23:38.846354+00:00"
     },
     {
         "node": "record_supervisor_decision",
-        "started_at": "2026-11-19T21:56:50.818998+00:00",
+        "started_at": "2026-11-20T14:23:38.847802+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -611,11 +611,11 @@
         },
         "status": "success",
         "output": {},
-        "finished_at": "2026-11-19T21:56:50.819235+00:00"
+        "finished_at": "2026-11-20T14:23:38.848006+00:00"
     },
     {
         "node": "rework_case",
-        "started_at": "2026-11-19T21:56:50.821057+00:00",
+        "started_at": "2026-11-20T14:23:38.849877+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -680,11 +680,11 @@
             "rework_count": 1,
             "supervisor_feedback": "Provide additional transaction evidence."
         },
-        "finished_at": "2026-11-19T21:56:50.821098+00:00"
+        "finished_at": "2026-11-20T14:23:38.849919+00:00"
     },
     {
         "node": "create_case_summary",
-        "started_at": "2026-11-19T21:56:50.822501+00:00",
+        "started_at": "2026-11-20T14:23:38.851300+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -758,11 +758,11 @@
                 "analysis": "The revised evidence supports a fee reversal."
             }
         },
-        "finished_at": "2026-11-19T21:56:50.822677+00:00"
+        "finished_at": "2026-11-20T14:23:38.851462+00:00"
     },
     {
         "node": "propose_action",
-        "started_at": "2026-11-19T21:56:50.824194+00:00",
+        "started_at": "2026-11-20T14:23:38.852910+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -832,11 +832,11 @@
                 "approval_required": true
             }
         },
-        "finished_at": "2026-11-19T21:56:50.824441+00:00"
+        "finished_at": "2026-11-20T14:23:38.853064+00:00"
     },
     {
         "node": "save_recommendation",
-        "started_at": "2026-11-19T21:56:50.826047+00:00",
+        "started_at": "2026-11-20T14:23:38.854851+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -902,11 +902,11 @@
         "output": {
             "recommendation_id": "REC-002"
         },
-        "finished_at": "2026-11-19T21:56:50.826139+00:00"
+        "finished_at": "2026-11-20T14:23:38.854982+00:00"
     },
     {
         "node": "request_supervisor_review",
-        "started_at": "2026-11-19T21:56:50.827826+00:00",
+        "started_at": "2026-11-20T14:23:38.856917+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -972,11 +972,11 @@
         "output": {
             "approval_request_id": "APR-002"
         },
-        "finished_at": "2026-11-19T21:56:50.827912+00:00"
+        "finished_at": "2026-11-20T14:23:38.857008+00:00"
     },
     {
         "node": "wait_for_approval",
-        "started_at": "2026-11-19T21:56:50.829585+00:00",
+        "started_at": "2026-11-20T14:23:38.858676+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -1043,11 +1043,11 @@
             "approval_status": "approved",
             "supervisor_feedback": ""
         },
-        "finished_at": "2026-11-19T21:56:50.829656+00:00"
+        "finished_at": "2026-11-20T14:23:38.858744+00:00"
     },
     {
         "node": "record_supervisor_decision",
-        "started_at": "2026-11-19T21:56:50.831470+00:00",
+        "started_at": "2026-11-20T14:23:38.860355+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -1111,11 +1111,11 @@
         },
         "status": "success",
         "output": {},
-        "finished_at": "2026-11-19T21:56:50.831918+00:00"
+        "finished_at": "2026-11-20T14:23:38.860835+00:00"
     },
     {
         "node": "finalize_case",
-        "started_at": "2026-11-19T21:56:50.834261+00:00",
+        "started_at": "2026-11-20T14:23:38.863213+00:00",
         "input": {
             "complaint_id": "CMP-001",
             "complaint_data": {
@@ -1181,6 +1181,6 @@
         "output": {
             "final_status": "Closed"
         },
-        "finished_at": "2026-11-19T21:56:50.834756+00:00"
+        "finished_at": "2026-11-20T14:23:38.863554+00:00"
     }
 ]

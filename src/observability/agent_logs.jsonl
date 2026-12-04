@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-04T21:32:10.080394Z", "component": "search_agent", "event_type": "started", "message": "Starting complaint investigation", "complaint_id": "CMP004"}
+{"timestamp": "2026-12-04T21:46:17.013489Z", "component": "search_agent", "event_type": "started", "message": "Starting complaint investigation", "complaint_id": "CMP004"}
+{"timestamp": "2026-12-04T21:49:12.351165Z", "component": "search_agent", "event_type": "agent_completed", "message": "Search agent completed.", "complaint_id": "CMP004", "latency_seconds": 163.86171240000112}
+{"timestamp": "2026-12-04T21:49:12.356677Z", "component": "write_agent", "event_type": "started", "message": "Starting submit for approval", "complaint_id": "CMP004"}
+{"timestamp": "2026-12-04T21:54:33.257557Z", "component": "write_agent", "event_type": "agent_completed", "message": "Submit for approval completed", "complaint_id": "CMP004", "latency_seconds": 309.0601428999944}
+{"timestamp": "2026-12-04T21:54:33.277972Z", "component": "write_agent", "event_type": "started", "message": "Starting case review", "complaint_id": "CMP004"}
+{"timestamp": "2026-12-04T21:59:30.048167Z", "component": "write_agent", "event_type": "agent_completed", "message": "Review case completed.", "complaint_id": "CMP004", "latency_seconds": 286.31047480000416}

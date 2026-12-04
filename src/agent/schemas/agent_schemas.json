@@ -1,0 +1,77 @@
+{
+    "$defs": {
+        "Category": {
+            "type": "string",
+            "enum": [
+                "Fee Dispute",
+                "Service Delay",
+                "Card Issue",
+                "Customer Service",
+                "Transaction Error",
+                "Online Banking",
+                "Fraud Claim"
+            ]
+        },
+        "Classification": {
+            "type": "object",
+            "required": [
+                "category",
+                "confidence"
+            ],
+            "properties": {
+                "category": {
+                    "$ref": "#/$defs/Category"
+                },
+                "confidence": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                }
+            }
+        },
+        "CaseSummary": {
+            "type": "object",
+            "required": [
+                "verified_facts",
+                "policy_evidence",
+                "analysis"
+            ],
+            "properties": {
+                "verified_facts": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "policy_evidence": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "analysis": {
+                    "type": "string"
+                }
+            }
+        },
+        "ProposedAction": {
+            "type": "object",
+            "required": [
+                "action",
+                "rationale",
+                "approval_required"
+            ],
+            "properties": {
+                    "action": {
+                        "type": "string"
+                    },
+                    "rationale": {
+                        "type": "string"
+                    },
+                    "approval_required": {
+                        "type": "boolean"
+                    }
+            }
+        }
+    }
+}

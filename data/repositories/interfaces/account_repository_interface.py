@@ -10,3 +10,7 @@ class AccountRepositoryInterface(ABC):
     @abstractmethod
     def get_all(self, db:Session):
         pass
+
+    @abstractmethod
+    def get_by_id(self, db:Session, account_id):
+        pass

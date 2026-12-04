@@ -2,6 +2,7 @@ import os
 import logging
 import chromadb
 import json
+import sys
 
 
 class VectorStoreService:
@@ -30,7 +31,7 @@ class VectorStoreService:
             name = collection_name, metadata={"hnsw:space":"cosine"}
         )
 
-        logging.basicConfig(level = logging.INFO, format="%(asctime)s - %(message)s")
+        logging.basicConfig(level = logging.INFO, format="%(asctime)s - %(message)s", stream=sys.stderr)
 
     def prepare_metadata(self, record):
         metadata = {

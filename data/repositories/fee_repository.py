@@ -3,10 +3,8 @@ from src.models.models import Fee
 
 
 class FeeRepository:
-    def __init__(self, db: Session):
+    def get_by_account_id(self, db:Session, account_id):
         self.db = db
-
-    def get_by_account_id(self, account_id):
         return (
             self.db.query(Fee)
             .filter(Fee.account_id == account_id)
@@ -14,7 +12,8 @@ class FeeRepository:
             .all()
         )
 
-    def get_active_fees(self, account_id: str):
+    def get_active_fees(self, db:Session, account_id: str):
+        self.db = db
         return (
             self.db.query(Fee)
             .filter(

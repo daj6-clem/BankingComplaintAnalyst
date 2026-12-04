@@ -16,8 +16,7 @@ import chromadb
 #  }
 
 class RetrievalError(Exception):
-    """Raised when policy retrieval fails"""
-    print("Retrieval Error")
+    pass
 
 class RetrievalService:
     logger = logging.getLogger(__name__)

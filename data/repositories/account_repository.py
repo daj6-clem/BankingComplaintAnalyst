@@ -8,5 +8,11 @@ class AccountRepository:
                 .all()
         )
 
+    def get_by_id(self, db:Session, account_id):
+        return (db.query(Account)
+                .filter(Account.account_id == account_id)
+                .all()
+                )
+
     def get_all(self, db:Session):
         return (db.query(Account).all())

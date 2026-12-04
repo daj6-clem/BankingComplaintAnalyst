@@ -11,13 +11,25 @@ from data.connection import SessionLocal
 from data.repositories.complaint_repository import ComplaintRepository
 from data.repositories.customer_repository import CustomerRepository
 from data.repositories.account_repository import AccountRepository
-from data.repositories.complaint_status_history_repository import (
-    ComplaintStatusHistoryRepository
-)
+from data.repositories.complaint_status_history_repository import ComplaintStatusHistoryRepository
+from data.repositories.audit_log_repository import AuditLogRepository
+from data.repositories.complaint_note_repository import ComplaintNoteRepository
+from data.repositories.fee_repository import FeeRepository
+from data.repositories.recommendation_repository import RecommendationRepository
+from data.repositories.review_decision_repository import ReviewDecisionRepository
+from data.repositories.review_request_repository import ReviewRequestRepository
+from data.repositories.transaction_repository import TransactionRepository
 
 from src.services.complaint_service import ComplaintService
 from src.services.customer_service import CustomerService
 from src.services.account_service import AccountService
+from src.services.audit_log_service import AuditLogService
+from src.services.complaint_note_service import ComplaintNoteService
+from src.services.fee_service import FeeService
+from src.services.recommendation_service import RecommendationService 
+from src.services.review_decision_service import ReviewDecisionService
+from src.services.review_request_service import ReviewRequestService
+from src.services.transaction_service import TransactionService
 
 from src.rag.ingestion_service import IngestionService
 from src.rag.embedding_service import EmbeddingService
@@ -52,6 +64,34 @@ def get_customer_service():
 def get_account_service():
     repository = AccountRepository()
     return AccountService(repository = repository)
+
+def get_audit_log_service():
+    repository = AuditLogRepository()
+    return AuditLogService(repository = repository)
+
+def get_complaint_note_service():
+    repository = ComplaintNoteRepository()
+    return ComplaintNoteService(repository = repository)
+
+def get_fee_service():
+    repository = FeeRepository()
+    return FeeService(repository = repository)
+
+def get_recommendation_service():
+    repository = RecommendationRepository()
+    return RecommendationService(repository = repository)
+
+def get_review_decision_service():
+    repository = ReviewDecisionRepository()
+    return ReviewDecisionService(repository = repository)
+
+def get_review_request_service():
+    repository = ReviewRequestRepository()
+    return ReviewRequestService(repository = repository)
+
+def get_transaction_service():
+    repository = TransactionRepository()
+    return TransactionService(repository = repository)
 
 @lru_cache
 def get_openai_client():

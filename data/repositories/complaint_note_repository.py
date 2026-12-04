@@ -3,16 +3,15 @@ from src.models.models import ComplaintNote
 
 
 class ComplaintNoteRepository:
-    def __init__(self, db: Session):
+    def get_by_id(self, db:Session, note_id: str) -> ComplaintNote | None:
         self.db = db
-
-    def get_by_id(self, note_id: str) -> ComplaintNote | None:
         return (self.db.query(ComplaintNote)
                 .filter(ComplaintNote.note_id == note_id)
                 .first()
                 )
     
-    def get_for_complaint(self, complaint_id: str) -> list[ComplaintNote]:
+    def get_for_complaint(self, db: Session, complaint_id: str) -> list[ComplaintNote]:
+        self.db = db
         return (self.db.query(ComplaintNote).filter(
             ComplaintNote.complaint_id == complaint_id
         )
@@ -23,7 +22,8 @@ class ComplaintNoteRepository:
         )
 
         
-    def create(self, note: ComplaintNote):
+    def create(self, db: Session, note: ComplaintNote):
+        self.db = db
         self.db.add(note)
         self.db.commit()
         self.db.refresh(note)

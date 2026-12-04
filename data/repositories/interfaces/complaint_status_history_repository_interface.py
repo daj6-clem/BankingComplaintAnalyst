@@ -10,3 +10,7 @@ class ComplaintStatusHistoryRepositoryInterface(ABC):
     @abstractmethod
     def get_csh_history(self, db:Session):
         pass
+
+    @abstractmethod
+    def get_csh_history_for_complaint(self, db:Session, complaint_id:str):
+        pass

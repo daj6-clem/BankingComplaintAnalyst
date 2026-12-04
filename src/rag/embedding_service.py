@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import time
 import logging
@@ -25,7 +26,8 @@ class EmbeddingService:
 
         logging.basicConfig(
             level = logging.INFO,
-            format="%(asctime)s - %(message)s"
+            format="%(asctime)s - %(message)s",
+            stream=sys.stderr
         )
 
     def embed_chunks(self, chunks, max_retries = 3):
